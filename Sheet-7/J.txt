@@ -1,0 +1,17 @@
+#include<stdio.h>
+long long int solve(int i,int n, long long int ans)
+{
+    if(i<=n)
+    {
+        ans = ans * i;
+        solve(i+1,n,ans);
+    }
+    else{printf("%lld",ans);}
+}
+int main()
+{
+    int n;
+    scanf("%d",&n);
+    long long int ans = 1;
+    solve(1,n,ans);
+}

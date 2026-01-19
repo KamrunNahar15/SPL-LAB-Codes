@@ -1,0 +1,23 @@
+#include <stdio.h>
+ 
+void toBinary(long N) {
+    if(N == 0)
+        return;
+    toBinary(N / 2);
+    printf("%ld", N % 2);
+}
+ 
+int main() {
+    int T;
+    scanf("%d", &T);
+    while(T--) {
+        long N;
+        scanf("%ld", &N);
+        if(N == 0)
+            printf("0");
+        else
+            toBinary(N);
+        printf("\n");
+    }
+    return 0;
+}
